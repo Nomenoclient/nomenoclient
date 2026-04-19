@@ -1,0 +1,23 @@
+  {
+  "schemaVersion": 1,
+  "id": "cloud",
+  "version": "${version}",
+  "name": "NomenoClient",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/nomenoclient/icons/avatar.png",
+  "environment": "client",
+  "entrypoints": {},
+  "mixins": [
+    "cloud.mixins.json"
+  ],
+  "accessWidener": "nomenoclient.accesswidener",
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
